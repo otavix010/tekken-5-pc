@@ -1,0 +1,39 @@
+{
+    "nome": "Tekken 5",
+    "serial": "SLUS-21059",
+    "elf": "SLUS_210.59",
+    "cd_root": "",
+    "exe": "tekken-5.exe",
+    "icone_capa": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Tekken%205%20%28USA%29.png",
+    "iso_sha1": [
+        "aec7958a90d603daec0bf850f2f0eb19029cf11f"
+    ],
+    "elf_sha1": [
+        "ddc892788e5be165dd89b2d1355660781a6e4500"
+    ],
+    "elf_estendido": {
+        "arquivo": "TK5DATA3.BIN",
+        "entradas": [
+            {
+                "entrada": 5,
+                "endereco": "0x1F0180"
+            },
+            {
+                "entrada": 6,
+                "endereco": "0x488000"
+            }
+        ],
+        "sha1": "80ae20f051d08602a3fa732742ca7ac9f8c47aa5"
+    },
+    "versao": "americana, SLUS-21059",
+    "ambiente": {
+        "PS2X_VU1_NATIVO": "1",
+        "PS2X_GS_THREAD": "1",
+        "PS2X_MTVU": "0",
+        "PS2X_GS_FILA": "65536",
+        "PS2X_MTVU_FILA": "2048",
+        "PS2X_GS_THREADS": "4",
+        "PS2X_GS_GIRO": "0",
+        "PS2X_RELOGIO_REAL": "1"
+    }
+}
