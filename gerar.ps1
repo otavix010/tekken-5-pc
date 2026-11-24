@@ -395,7 +395,7 @@ Etapa '2_disco' {
     Msg 'extraindo os arquivos do disco para trabalho\disc'
     # 21/11 (reports 1415/1416): ISO de outro jogo que tem port nosso → dizer qual página usar no launcher
     $IRMAOS = @{ 'SCUS97399' = 'God of War'; 'SCUS97481' = 'God of War II'; 'SLES52326' = 'Spawn: Armageddon';
-                 'SLUS21168' = 'Castlevania: Curse of Darkness'; 'SLUS20733' = 'Castlevania: Lament of Innocence' }
+                 'SLUS21168' = 'Castlevania: Curse of Darkness'; 'SLUS20733' = 'Castlevania: Lament of Innocence'; 'SLUS21059' = 'Tekken 5'; 'SLUS20360' = 'Blade II' }
     try { Exec $LOG "`"$FERR`" extrai_iso `"$Iso`" `"$T\disc`" --elf `"$($JOGO.elf)`"" }
     catch {
         $txtLog = Get-Content -LiteralPath $LOG -Raw -ErrorAction SilentlyContinue
@@ -435,7 +435,7 @@ Etapa '2_disco' {
         Remove-Item -LiteralPath $ELF -Force
         # 21/11 (reports 1415/1416): ISO de outro jogo que tem port nosso → dizer qual página usar no launcher
     $IRMAOS = @{ 'SCUS97399' = 'God of War'; 'SCUS97481' = 'God of War II'; 'SLES52326' = 'Spawn: Armageddon';
-                 'SLUS21168' = 'Castlevania: Curse of Darkness'; 'SLUS20733' = 'Castlevania: Lament of Innocence' }
+                 'SLUS21168' = 'Castlevania: Curse of Darkness'; 'SLUS20733' = 'Castlevania: Lament of Innocence'; 'SLUS21059' = 'Tekken 5'; 'SLUS20360' = 'Blade II' }
     try { Exec $LOG "`"$FERR`" extrai_iso `"$Iso`" `"$T\disc`" --elf `"$($JOGO.elf)`"" }
     catch {
         $txtLog = Get-Content -LiteralPath $LOG -Raw -ErrorAction SilentlyContinue
@@ -472,7 +472,7 @@ Etapa '2_disco' {
             $es = "Edición diferente (otra región/versión): el disco es $txtSerial y este port solo admite $($JOGO.serial)."
             # 21/11 (reports 1415/1416): a imagem é de OUTRO jogo que tem port nosso → dizer qual página usar no launcher
             $irmaos = @{ 'SCUS97399' = 'God of War'; 'SCUS97481' = 'God of War II'; 'SLES52326' = 'Spawn: Armageddon';
-                         'SLUS21168' = 'Castlevania: Curse of Darkness'; 'SLUS20733' = 'Castlevania: Lament of Innocence' }
+                         'SLUS21168' = 'Castlevania: Curse of Darkness'; 'SLUS20733' = 'Castlevania: Lament of Innocence'; 'SLUS21059' = 'Tekken 5'; 'SLUS20360' = 'Blade II' }
             if ($irmaos.ContainsKey($lido)) {
                 $outro = $irmaos[$lido]
                 $pt = "Esta imagem é do $outro ($txtSerial), não do $($JOGO.nome). Use a página do $outro no launcher (ou o port dele)."
