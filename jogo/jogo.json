@@ -34,6 +34,7 @@
         "PS2X_MTVU_FILA": "2048",
         "PS2X_GS_THREADS": "4",
         "PS2X_GS_GIRO": "0",
-        "PS2X_RELOGIO_REAL": "1"
+        "PS2X_RELOGIO_REAL": "1",
+        "PS2X_ESTADOS": "1"
     }
 }
