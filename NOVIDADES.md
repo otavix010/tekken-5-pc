@@ -3,6 +3,14 @@
 O Otavix Launcher mostra este arquivo na página "Novidades" do jogo. Cada atualização tem um título
 "## <data> · <versão>" e o texto em português (### pt), inglês (### en) e espanhol (### es). As mais novas ficam em cima.
 
+## 02/12/2026 · 0.1.5
+### pt
+- **Linux (beta):** o `scripts/linux/gerar.sh` foi igualado ao dos outros ports (lê as listas do jogo.json do mesmo jeito que o gerar.ps1). No Windows nada muda.
+### en
+- **Linux (beta):** `scripts/linux/gerar.sh` now matches the other ports (it reads the jogo.json lists the same way as gerar.ps1). Nothing changes on Windows.
+### es
+- **Linux (beta):** el `scripts/linux/gerar.sh` quedó igual al de los demás ports (lee las listas del jogo.json igual que el gerar.ps1). En Windows no cambia nada.
+
 ## 01/12/2026 · 0.1.4
 ### pt
 - **Linux (beta):** o port pode ser gerado no Linux com `scripts/linux/gerar.sh --iso <a sua ISO>` (as mesmas etapas do gerar.ps1, incluindo a parte do jogo que fica fora do executável principal; as ferramentas de compilação são baixadas na primeira vez) e roda pelo Proton com `jogar.sh`. No Windows nada muda.

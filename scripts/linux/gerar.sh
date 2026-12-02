@@ -112,10 +112,12 @@ JOGO_SH=$(python3 - "$R/jogo/jogo.json" <<'EOF'
 import json, shlex, sys
 j = json.load(open(sys.argv[1], encoding='utf-8'))
 def v(n, x): print(f'J_{n}={shlex.quote(str(x))}')
+def lst(x, sep):  # como o -join do PowerShell: uma string sozinha ("vu1_quentes": "todos") vai inteira
+    return x if isinstance(x, str) else sep.join(x or [])
 v('NOME', j['nome']); v('SERIAL', j['serial']); v('ELF', j['elf']); v('EXE', j['exe']); v('VERSAO', j['versao'])
 v('CD_ROOT', j.get('cd_root') or '')
-v('ELF_SHA1', ' '.join(j.get('elf_sha1') or [])); v('ISO_SHA1', ' '.join(j.get('iso_sha1') or []))
-v('VU1_QUENTES', ','.join(j.get('vu1_quentes') or []))
+v('ELF_SHA1', lst(j.get('elf_sha1'), ' ')); v('ISO_SHA1', lst(j.get('iso_sha1'), ' '))
+v('VU1_QUENTES', lst(j.get('vu1_quentes'), ','))
 v('AMBIENTE', '\n'.join(f'{k}={x}' for k, x in (j.get('ambiente') or {}).items()))
 v('ELF_ESTENDIDO', json.dumps(j['elf_estendido']) if j.get('elf_estendido') else '')
 EOF
