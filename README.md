@@ -6,7 +6,7 @@
   <a href="https://github.com/otavix010/tekken-5-pc/commits/main"><img alt="Última atualização" src="https://img.shields.io/github/last-commit/otavix010/tekken-5-pc?label=%C3%BAltima%20atualiza%C3%A7%C3%A3o"></a>
   <a href="https://github.com/otavix010/otavix-launcher/releases/latest"><img alt="Baixar o Otavix Launcher" src="https://img.shields.io/badge/Otavix%20Launcher-baixar-b00020"></a>
   <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows-10%2F11-0078d4">
-  <img alt="Linux: não suportado no momento" src="https://img.shields.io/badge/Linux-n%C3%A3o%20suportado-lightgrey">
+  <img alt="Linux / SteamOS: beta" src="https://img.shields.io/badge/Linux%20%2F%20SteamOS-beta-e0a000">
 </p>
 
 <p align="center">
@@ -81,8 +81,8 @@ Um aviso curto na tela confirma ("Estado salvo no espaço 3"). Não dá para sal
 
 | | **Windows** | **Linux / SteamOS** |
 |---|---|---|
-| Situação | **beta** (este port) | **não suportado no momento** |
-| Como jogar | pelo launcher, ou `gerar.cmd` e `jogar.cmd` | só o port de *God of War: Ascension* tem versão Linux (beta) por enquanto |
+| Situação | **beta** (este port) | **beta** (pelo Proton) |
+| Como jogar | pelo launcher, ou `gerar.cmd` e `jogar.cmd` | pelo launcher (versão Linux), ou `scripts/linux/gerar.sh --iso <sua ISO>` e `jogar.sh` |
 
 ## Requisitos
 
@@ -101,7 +101,7 @@ FPS de jogo, no motor 0.1.30, em resolução interna 1x (quadros que o jogo de f
 | **PC 1** | Ryzen 7 9800X3D | RTX 5080 | 58 a 60 (lutas do Story Battle, 1x) |
 | **PC 2** | Core i5-11400F | RX 9060 XT | não medido |
 | **Notebook** | Core i5-10300H (4/8) | GTX 1650 | não medido |
-| **Portátil** | Legion Go S (Linux) | Radeon 780M | não suportado |
+| **Portátil** | Legion Go S (Linux) | Radeon 780M | roda pelo Proton (gerado do zero, jogado, save state salva e carrega); FPS ainda não medido |
 
 ## Problemas conhecidos
 
@@ -142,7 +142,7 @@ Depois de atualizar o port, `gerar.cmd -RefazerDe 3` baixa o motor novo, retradu
 
 **Este repositório tem o jogo?** Não. Você precisa da sua própria cópia do DVD; o gerador monta o port no seu PC a partir da sua ISO.
 
-**Roda no Linux ou no SteamOS?** Ainda não: só o port de *God of War: Ascension* tem versão Linux (beta). Este roda no Windows.
+**Roda no Linux ou no SteamOS?** Sim, em beta, pelo Proton. Na Steam, instale o "Proton Experimental" (ou o GE-Proton) e abra a Steam uma vez; depois use o launcher (versão Linux) ou gere com `scripts/linux/gerar.sh --iso <sua ISO>` e jogue com `jogar.sh`. Na primeira vez o gerador baixa as ferramentas de compilação (o LLVM e o SDK do Windows); quem já gerou um port do *God of War: Ascension* ou de PSP não baixa de novo. Testamos num portátil com Linux (Legion Go S): gera do zero, joga e o save state salva e carrega.
 
 **O gerador disse "executável modificado", "edição diferente" ou que o código descomprimido não é o esperado. E agora?** "Edição diferente" é outra região ou versão do disco; "executável modificado" ou código diferente é o mesmo disco com arquivos alterados (patch, tradução, hack ou ISO danificada). Use uma cópia original sem modificações (SLUS-21059).
 
@@ -172,7 +172,7 @@ Depois de atualizar o port, `gerar.cmd -RefazerDe 3` baixa o motor novo, retradu
 
 A **native PC port** of *Tekken 5* (PlayStation 2, 2005) made by **static recompilation** with the project's own PS2 engine. **Beta, first release.** It runs from the start (intro video, title screen, menus, Story Battle fights with pause, K.O., replay and "Continue?", and the attract demo with the rankings) at **60 FPS on a current PC**; it has not been played to the end in the port yet, and the extra modes (Arcade History, Devil Within and the rest) have not been tested. The console's graphics chip (GS) runs on your GPU (OpenGL 4.3). **Save states** in 9 slots: F5 saves, F8 loads, F6/F7 change the slot (controller: hold Select + RB / LB / D-pad left-right); they work only with the same port version. Options in the launcher: window or fullscreen (F11 / Alt+Enter), window size, internal resolution (1x, 2x or 4x), upscaler (bilinear, AMD FSR 1, NVIDIA Image Scaling) and sharpness, FXAA. The picture stays 4:3 (no widescreen or 30 FPS mode yet). Keyboard and mouse work alongside the controller.
 
-**Platforms:** Windows 10/11 only for now (Linux is not supported yet; only the *God of War: Ascension* port has a Linux beta). **Easiest: the [Otavix Launcher](https://github.com/otavix010/otavix-launcher/releases/latest).**
+**Platforms:** Windows 10/11, and Linux / SteamOS in beta through Proton (install "Proton Experimental" or GE-Proton in Steam, then use the Linux launcher or `scripts/linux/gerar.sh --iso <your ISO>` and `jogar.sh`). **Easiest: the [Otavix Launcher](https://github.com/otavix010/otavix-launcher/releases/latest).**
 
 **Bring your own game**: no game code or data here, only the function map (addresses), translation settings and the VU1 "recipe" (offsets and sizes). The disc's executable is only a loader; the game code is compressed in `TK5DATA3.BIN`, and the generator unpacks it from your disc and checks it by SHA-1 before translating. You need the **US** release (SLUS-21059, Redump "Tekken 5 (USA)") as an **.iso**. Install Visual Studio 2022 Build Tools with C++, CMake and Clang (commands above), download this repository to a path without spaces with about 15 GB free, double-click **`gerar.cmd`** (it checks your ISO, extracts the disc files, downloads the prebuilt engine package (no Git needed), translates the game code on your PC and builds it, in 5 to 30 minutes; 16 GB of RAM needed), then play with **`jogar.cmd`**.
 
