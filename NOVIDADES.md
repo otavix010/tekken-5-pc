@@ -3,6 +3,17 @@
 O Otavix Launcher mostra este arquivo na página "Novidades" do jogo. Cada atualização tem um título
 "## <data> · <versão>" e o texto em português (### pt), inglês (### en) e espanhol (### es). As mais novas ficam em cima.
 
+## 06/12/2026 · 0.1.8
+### pt
+- **Etapa 6 (compilar) sem parecer travada:** os pedaços grandes do jogo levam de 5 a 30 minutos cada para compilar, e nesse tempo o log ficava parado na mesma linha. Agora, a cada minuto sem novidade, o gerador escreve "ainda compilando (N min; [x/y] prontos)", e é essa a linha que o launcher mostra.
+- **Ícone do jogo:** a capa agora vem do servidor do launcher, a mesma imagem da página do jogo.
+### en
+- **Step 6 (build) no longer looks stuck:** the big parts of the game take 5 to 30 minutes each to compile, and meanwhile the log stayed on the same line. Now, every minute without news, the generator writes "ainda compilando (N min; [x/y] prontos)" ("still compiling"), and that is the line the launcher shows.
+- **Game icon:** the cover now comes from the launcher server, the same image as the game page.
+### es
+- **Paso 6 (compilar) sin parecer colgado:** las partes grandes del juego tardan de 5 a 30 minutos cada una en compilar, y mientras tanto el log se quedaba en la misma línea. Ahora, cada minuto sin novedades, el generador escribe "ainda compilando (N min; [x/y] prontos)" ("todavía compilando"), y esa es la línea que muestra el launcher.
+- **Icono del juego:** la portada ahora viene del servidor del launcher, la misma imagen de la página del juego.
+
 ## 05/12/2026 · 0.1.7
 ### pt
 - **Motor PS2 0.1.39:** corrige um erro do motor nas contas de vetor (VU0) feitas fora da linha principal do jogo: o registrador vf0, que deve valer sempre (0, 0, 0, 1), começava zerado nelas. No Medal of Honor: European Assault isso travava o jogo; a correção vale para todos os ports.
